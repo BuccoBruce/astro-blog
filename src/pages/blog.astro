@@ -7,6 +7,6 @@ import BlogPost from '../components/BlogPost.astro';
 <BaseLayout pageTitle={pageTitle}>
 	<p>This site will hold all my blog posts</p>
 	<ul>
-		 {allPosts.map((post: any) => <BlogPost url={post.url} title={post.frontmatter.title} />)}
+		{allPosts.map((post: any) => <BlogPost url={post.url} title={post.frontmatter.title} />)}
 	</ul>
 </BaseLayout>
